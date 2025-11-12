@@ -1,0 +1,41 @@
+Via pip (recomendado)
+# (opcional) atualizar ferramentas de build
+python -m pip install --upgrade pip setuptools wheel
+
+# básicos
+python -m pip install pandas numpy
+
+Escolha 1 — scikit-activeml (moderna, baseada em scikit-learn)
+python -m pip install scikit-activeml
+
+
+(É uma toolbox atual de active learning para scikit-learn.) 
+PyPI
++1
+
+Escolha 2 — modAL (framework popular e simples)
+python -m pip install modAL-python
+
+
+(Framework modular de active learning sobre scikit-learn.) 
+GitHub
++1
+
+Escolha 3 — libact (implementações acadêmicas)
+python -m pip install libact
+
+
+(Pacote com várias estratégias clássicas de active learning.) 
+PyPI
+
+Outra opção — active-learn
+python -m pip install active-learn
+
+
+(Biblioteca focada em deep active learning.) 
+PyPI
+
+Via Conda (se você usa Anaconda/Miniconda)
+conda install -c conda-forge pandas numpy
+# para as libs de active learning, use geralmente o pip dentro do conda:
+pip install scikit-activeml   # ou modAL-python, ou libact, ou active-learn
